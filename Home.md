@@ -1,0 +1,3 @@
+POLMO is an One Page HTML5 Template built with Bootstrap v3.3.4, HTML5 and CSS3 that have well-organized with valid code. This documentation provide you a clear & full guideline for how to use this Multipurpose HTML5 Template. If any hesitation about our product, please feel free to ask any question or contact with us for further question or any kind of solution. Now, it's time to dive in it for better conception
+
+Thank you for purchasing our theke. If you have any questions that are beyond the scope of this help file, please feel free to email on support or start a new topic in our support forum. Thanks so much!
